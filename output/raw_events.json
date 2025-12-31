@@ -1,0 +1,234 @@
+[
+  {
+    "source": "college_calendar",
+    "scraped_at": "2025-12-31T05:51:03.777245",
+    "raw_event": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "Cougar Night Lights",
+        "description": "Kick off your holiday season right!\n\nCougar Night Lights kicks off in the historic Cistern Yard surrounding Randolph Hall on Monday, December 1 for students, faculty and staff, then opens to the public the following evening, December 2.  \n\nThe treasured musical light show runs nightly, every half hour between 5:30 and 9 p.m., through January 1.",
+        "startDate": "2025-12-31T17:30:00-05:00",
+        "endDate": "2025-12-31",
+        "eventStatus": "EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "Cistern Yard",
+          "address": "66 George St, Charleston, SC 29424",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "32.783588",
+            "longitude": "-79.937172"
+          },
+          "sameAs": "https://calendar.charleston.edu/cistern-yard",
+          "url": "https://calendar.charleston.edu/cistern-yard"
+        },
+        "url": "https://calendar.charleston.edu/event/cougar-night-lights",
+        "image": "https://localist-images.azureedge.net/photos/51374126661788/huge/cf9eae456a3fa36e7b0be53b10598461e7748a46.jpg"
+      }
+    ]
+  },
+  {
+    "source": "college_calendar",
+    "scraped_at": "2025-12-31T05:51:03.777245",
+    "raw_event": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "Cougar Night Lights",
+        "description": "Kick off your holiday season right!\n\nCougar Night Lights kicks off in the historic Cistern Yard surrounding Randolph Hall on Monday, December 1 for students, faculty and staff, then opens to the public the following evening, December 2.  \n\nThe treasured musical light show runs nightly, every half hour between 5:30 and 9 p.m., through January 1.",
+        "startDate": "2026-01-01T17:30:00-05:00",
+        "endDate": "2026-01-01",
+        "eventStatus": "EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "Cistern Yard",
+          "address": "66 George St, Charleston, SC 29424",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "32.783588",
+            "longitude": "-79.937172"
+          },
+          "sameAs": "https://calendar.charleston.edu/cistern-yard",
+          "url": "https://calendar.charleston.edu/cistern-yard"
+        },
+        "url": "https://calendar.charleston.edu/event/cougar-night-lights",
+        "image": "https://localist-images.azureedge.net/photos/51374126661788/huge/cf9eae456a3fa36e7b0be53b10598461e7748a46.jpg"
+      }
+    ]
+  },
+  {
+    "source": "college_calendar",
+    "scraped_at": "2025-12-31T05:51:03.777245",
+    "raw_event": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "New Student and Family Orientation",
+        "description": "A one-day event for all incoming students starting in the spring 2026 semester and their families. This session is for iCharleston and freshman students.",
+        "startDate": "2026-01-05T07:30:00-05:00",
+        "endDate": "2026-01-05T16:00:00-05:00",
+        "eventStatus": "EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "Maybank Hall ",
+          "address": "169 Calhoun Street, Charleston, SC 29401",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "32.784767",
+            "longitude": "-79.937645"
+          },
+          "sameAs": "https://calendar.charleston.edu/maybank-hall",
+          "url": "https://calendar.charleston.edu/maybank-hall"
+        },
+        "url": "https://calendar.charleston.edu/event/new-student-and-family-orientation",
+        "image": "https://localist-images.azureedge.net/photos/50966366408783/huge/6f6d5a494fe8d70cdedb9bd127957c06223ec1d4.jpg"
+      }
+    ]
+  },
+  {
+    "source": "college_calendar",
+    "scraped_at": "2025-12-31T05:51:03.777245",
+    "raw_event": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "New Student and Family Orientation",
+        "description": "A one-day event for all incoming students starting in the spring 2026 semester and their families. This session is for transfer students.",
+        "startDate": "2026-01-06T07:30:00-05:00",
+        "endDate": "2026-01-06T16:00:00-05:00",
+        "eventStatus": "EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "Maybank Hall ",
+          "address": "169 Calhoun Street, Charleston, SC 29401",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "32.784767",
+            "longitude": "-79.937645"
+          },
+          "sameAs": "https://calendar.charleston.edu/maybank-hall",
+          "url": "https://calendar.charleston.edu/maybank-hall"
+        },
+        "url": "https://calendar.charleston.edu/event/new-student-and-family-orientation-96",
+        "image": "https://localist-images.azureedge.net/photos/50966381706467/huge/98eecd4e42f910219b63447b812db3f4ab6eb4ba.jpg"
+      }
+    ]
+  },
+  {
+    "source": "college_calendar",
+    "scraped_at": "2025-12-31T05:51:03.777245",
+    "raw_event": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "Textbook Donation Drive and Giveaway",
+        "description": "The Library Student Ambassadors & the Cougar Free Store are giving away free, used textbooks and accepting donations to ensure a successful start to your spring semester.",
+        "startDate": "2026-01-07T09:30:00-05:00",
+        "endDate": "2026-01-08T03:30:00-05:00",
+        "eventStatus": "EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "Cougar Mall",
+          "address": "66 George St, Charleston, SC 29424",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "32.784714",
+            "longitude": "-79.937828"
+          },
+          "sameAs": "https://calendar.charleston.edu/cougar-mall",
+          "url": "https://calendar.charleston.edu/cougar-mall"
+        },
+        "url": "https://calendar.charleston.edu/event/textbook-donation-drive-and-giveaway",
+        "image": "https://localist-images.azureedge.net/photos/51470933789167/huge/2443924059442ba050bdad75d1fa9b99f2c025f5.jpg"
+      }
+    ]
+  },
+  {
+    "source": "college_calendar",
+    "scraped_at": "2025-12-31T05:51:03.777245",
+    "raw_event": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "Halsey Institute New Year Free-for-All",
+        "description": "The Halsey Institute of Contemporary Art, in partnership with the Center for Sustainable Development, is hosting their third annual New Year Free-for-All, which includes an hour of communal art making followed by a party to celebrate the newly made work on view in the Halsey Institute's galleries!\n\nArt-making supplies will be on hand at the Halsey Institute, but attendees are also encouraged to let go of any materials and supplies that didn't work out for them in 2025.",
+        "startDate": "2026-01-08T18:00:00-05:00",
+        "endDate": "2026-01-08T20:30:00-05:00",
+        "eventStatus": "EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "Halsey Institute of Contemporary Art",
+          "address": "161 Calhoun Street",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "32.785133",
+            "longitude": "-79.937375"
+          },
+          "sameAs": "https://calendar.charleston.edu/halsey-institute-of-contemporary-art-197",
+          "url": "https://calendar.charleston.edu/halsey-institute-of-contemporary-art-197"
+        },
+        "url": "https://calendar.charleston.edu/event/halsey-institute-new-year-free-for-all",
+        "image": "https://localist-images.azureedge.net/photos/51578008198525/huge/8cd21c565052c0376a541019921374a2e9d1704a.jpg"
+      }
+    ]
+  },
+  {
+    "source": "college_calendar",
+    "scraped_at": "2025-12-31T05:51:03.777245",
+    "raw_event": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "Textbook Donation Drive and Giveaway",
+        "description": "The Library Student Ambassadors & the Cougar Free Store are giving away FREE used textbooks & accepting donations to ensure a successful start to your spring semester!",
+        "startDate": "2026-01-09T09:30:00-05:00",
+        "endDate": "2026-01-10T03:30:00-05:00",
+        "eventStatus": "EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "Cougar Mall",
+          "address": "66 George St, Charleston, SC 29424",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "32.784714",
+            "longitude": "-79.937828"
+          },
+          "sameAs": "https://calendar.charleston.edu/cougar-mall",
+          "url": "https://calendar.charleston.edu/cougar-mall"
+        },
+        "url": "https://calendar.charleston.edu/event/textbook-donation-drive-and-giveaway-2327",
+        "image": "https://localist-images.azureedge.net/photos/51470933789167/huge/2443924059442ba050bdad75d1fa9b99f2c025f5.jpg"
+      }
+    ]
+  },
+  {
+    "source": "college_calendar",
+    "scraped_at": "2025-12-31T05:51:03.777245",
+    "raw_event": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "Mocktail Week",
+        "description": "Stop by the Cougar Mall all week to enjoy a new, fun beverage, presented by CAB! \n\nMonday: CoffeeTuesday: Hot Chocolate Wednesday: Tea & Lemonade Thursday: SodaFriday: Mocktails",
+        "startDate": "2026-01-12T09:30:00-05:00",
+        "endDate": "2026-01-12T11:30:00-05:00",
+        "eventStatus": "EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "Cougar Mall",
+          "address": "66 George St, Charleston, SC 29424",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "32.784714",
+            "longitude": "-79.937828"
+          },
+          "sameAs": "https://calendar.charleston.edu/cougar-mall",
+          "url": "https://calendar.charleston.edu/cougar-mall"
+        },
+        "url": "https://calendar.charleston.edu/event/mocktail-week",
+        "image": "https://localist-images.azureedge.net/photos/51678836604846/huge/1b7dd1e60b5e0724e2bc37889ae57d4d6ad38e05.jpg"
+      }
+    ]
+  }
+]
