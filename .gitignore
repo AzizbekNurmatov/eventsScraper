@@ -1,0 +1,6 @@
+# Ignore environment variables
+.env
+
+# Optional: Ignore python cache and output folders
+__pycache__/
+output/ 

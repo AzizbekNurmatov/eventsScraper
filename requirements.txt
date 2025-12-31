@@ -1,2 +1,5 @@
 requests
 beautifulsoup4
+ollama
+supabase
+python-dotenv
